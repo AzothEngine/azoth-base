@@ -1,0 +1,498 @@
+{
+  "version": 2,
+  "files": {
+    ".github/actions/setup-build/action.yml": {
+      "sha256": "fca2f2d6b44448f629d273efdb11ca0e1f5e09950400a342a180d8c9352d1212",
+      "source": "azoth/packages/common/.github/actions/setup-build/action.yml"
+    },
+    ".github/pull_request_template.md": {
+      "sha256": "27c4e81d552332d3739d12ccef58e89b15d2678b57ebd8163be3e4974d6ff0b8",
+      "source": "azoth/packages/common/.github/pull_request_template.md"
+    },
+    ".github/scripts/cla.py": {
+      "sha256": "9ef37ffeb681523732a40866f0fc487d43d98cd00e8825456eabfe70cdbf99dd",
+      "source": ".github/scripts/cla.py"
+    },
+    ".github/workflows/ci.yml": {
+      "sha256": "abf2185d250826109ca488e536c6bddcefe51e104ec876271c652c5d84ebef2e",
+      "source": "azoth/packages/common/.github/workflows/ci.yml"
+    },
+    ".github/workflows/cla.yml": {
+      "sha256": "3d0d3205ef0fde047a7f0d2ddcb1f0d1cc8da7237cfd1be045ae3c1c010578ec",
+      "source": "azoth/packages/common/.github/workflows/cla.yml"
+    },
+    ".gitignore": {
+      "sha256": "25ca404b018e3bca3ed3f6d8d12134daaa3d292209ac818cfadc64bd210986ad",
+      "source": "azoth/packages/common/.gitignore"
+    },
+    "CLA-SIGNING.md": {
+      "sha256": "094610cc69fd6a6a915aa54c3fa1da9559644a9c24322fb7423375bcb17cf23d",
+      "source": "azoth/packages/docs/CLA-SIGNING.md"
+    },
+    "CLA.md": {
+      "sha256": "96dd3a00af6f1b2691d4c1ae7e6819ab922378060ccb8abb236696f2a97d4380",
+      "source": "azoth/packages/docs/CLA.md"
+    },
+    "CMakeLists.txt": {
+      "sha256": "5cbf8f7fce67938e658113560f054f9dc5d924a7f68706fd2e103de8f87a6356",
+      "source": "azoth/packages/libs/base/CMakeLists.txt"
+    },
+    "CONTRIBUTING.md": {
+      "sha256": "c18a93870045e6fd6f6cdfe0913a8328792a50d7e59142624ffbcde0bf947118",
+      "source": "azoth/packages/docs/CONTRIBUTING.md"
+    },
+    "LICENSE": {
+      "sha256": "89cbbb4275accf2f2f3f6b0b4b31375bc2e8de8312724cbc35053505e44da750",
+      "source": "LICENSES/LicenseRef-Azoth-Public-1.0.txt"
+    },
+    "LICENSES/LicenseRef-Azoth-Commercial.txt": {
+      "sha256": "9c72ba5db9c08c477520b8c211a23819eca1961b2020cf60036596f749287831",
+      "source": "LICENSES/LicenseRef-Azoth-Commercial.txt"
+    },
+    "LICENSES/LicenseRef-Azoth-Public-1.0.txt": {
+      "sha256": "89cbbb4275accf2f2f3f6b0b4b31375bc2e8de8312724cbc35053505e44da750",
+      "source": "LICENSES/LicenseRef-Azoth-Public-1.0.txt"
+    },
+    "README.md": {
+      "sha256": "9cf357b0c04fb685ddf324922bb5fdd3b51940b47f6c51331113060178310b5f",
+      "source": "azoth/packages/libs/base/README.md"
+    },
+    "cmake/AzothAppleLink.cmake": {
+      "sha256": "5e96831f5c60bcef96105901ba943b6f314c36f4cb5de9a8251cb20f1ecb72dd",
+      "source": "azoth/packages/cmake/AzothAppleLink.cmake"
+    },
+    "cmake/AzothBaseConfig.cmake.in": {
+      "sha256": "bbb9e2d84d48901174de600d79871bc7ba32d3795a93967cb62c70413d0a15f2",
+      "source": "azoth/packages/libs/base/cmake/AzothBaseConfig.cmake.in"
+    },
+    "cmake/AzothPublicSources.cmake": {
+      "sha256": "b9c2cece22d72f892984632a3521916ab7c83e697d4cdc09a27017413d8ed604",
+      "source": "azoth/packages/common/cmake/AzothPublicSources.cmake"
+    },
+    "cmake/Sources.cmake": {
+      "sha256": "cceb5258fca843888f5eaa92da666537174d139bcfc972a875f2f03f3db7191f",
+      "source": "azoth/packages/libs/base/cmake/Sources.cmake"
+    },
+    "lib/include/azoth/base/attr/align_func.hpp": {
+      "sha256": "e1bf7c04ac789b44a239a83be07a9b425000fe0f7345e2e11faa15b8b5bc5e46",
+      "source": "azoth/lib/include/azoth/base/attr/align_func.hpp"
+    },
+    "lib/include/azoth/base/attr/cold.hpp": {
+      "sha256": "42b918159eadbedb9e946954b62bd0d00397d6c6c39016484ee7a07142776412",
+      "source": "azoth/lib/include/azoth/base/attr/cold.hpp"
+    },
+    "lib/include/azoth/base/attr/export.hpp": {
+      "sha256": "131f43d7e50d7bfb54072d795dbea93fea9333a082bbd04fc42e0266aebef6e8",
+      "source": "azoth/lib/include/azoth/base/attr/export.hpp"
+    },
+    "lib/include/azoth/base/attr/flag_enum.hpp": {
+      "sha256": "f3acd77d274cb258c84b00873d9dcf318a4ee42a6ddc847319aabc8ee1e01ed3",
+      "source": "azoth/lib/include/azoth/base/attr/flag_enum.hpp"
+    },
+    "lib/include/azoth/base/attr/flatten.hpp": {
+      "sha256": "b5403af41d0af6bf696183d5f26c812617f569fa9dd9307709d4c273650693de",
+      "source": "azoth/lib/include/azoth/base/attr/flatten.hpp"
+    },
+    "lib/include/azoth/base/attr/force_inline.hpp": {
+      "sha256": "66121c9b88aa4c351447afaa427b0050d33092fa2158e3fa42f7e1e84ca43cca",
+      "source": "azoth/lib/include/azoth/base/attr/force_inline.hpp"
+    },
+    "lib/include/azoth/base/attr/force_inline_lambda.hpp": {
+      "sha256": "d5fd311c00db0a67d2116746d104ceba6c726e5ce2dfcb02bc78c27163110042",
+      "source": "azoth/lib/include/azoth/base/attr/force_inline_lambda.hpp"
+    },
+    "lib/include/azoth/base/attr/gsl/owner.hpp": {
+      "sha256": "d5a15b7f630f85c9aa1d6cd4fc20e27f96ca471bce1b98a7e1999203acab7a2d",
+      "source": "azoth/lib/include/azoth/base/attr/gsl/owner.hpp"
+    },
+    "lib/include/azoth/base/attr/gsl/pointer.hpp": {
+      "sha256": "e4fcc1c97288779fb87592ea1d3fbc8146805cfb0bed0ca6ee341bbadd794d03",
+      "source": "azoth/lib/include/azoth/base/attr/gsl/pointer.hpp"
+    },
+    "lib/include/azoth/base/attr/gsl/suppress.hpp": {
+      "sha256": "6e5bdad031ad09e46d52af14d9034b857e8910b75747f99fa9559887bf93c388",
+      "source": "azoth/lib/include/azoth/base/attr/gsl/suppress.hpp"
+    },
+    "lib/include/azoth/base/attr/hot.hpp": {
+      "sha256": "139da2f955699d225a554e6569beb250d9e18820747ecea11842cd0594e0a431",
+      "source": "azoth/lib/include/azoth/base/attr/hot.hpp"
+    },
+    "lib/include/azoth/base/attr/ide/rs_format.hpp": {
+      "sha256": "2a15b0e9c2f149bb05c35866137e35c5edf88330bdfb2a239500560f551dea8b",
+      "source": "azoth/lib/include/azoth/base/attr/ide/rs_format.hpp"
+    },
+    "lib/include/azoth/base/attr/ide/rs_guard.hpp": {
+      "sha256": "e948c6a10de0d0e80137d363394f0f2da2598d8c91192af02b3235ec1c21d09a",
+      "source": "azoth/lib/include/azoth/base/attr/ide/rs_guard.hpp"
+    },
+    "lib/include/azoth/base/attr/ide/rs_has_side_effects.hpp": {
+      "sha256": "8d0e776ef6d2528784292122b028164da75b0cb98f395296c2b55ebe943cd575",
+      "source": "azoth/lib/include/azoth/base/attr/ide/rs_has_side_effects.hpp"
+    },
+    "lib/include/azoth/base/attr/ide/rs_pass_by_value.hpp": {
+      "sha256": "fb33233a5db888d0a13af548b31b67d6d48d618ddd2cdb463f014033d9a74f9a",
+      "source": "azoth/lib/include/azoth/base/attr/ide/rs_pass_by_value.hpp"
+    },
+    "lib/include/azoth/base/attr/ide/rs_used_implicitly.hpp": {
+      "sha256": "1bf8c31792e5e44ec0e99cbbba65260bf99137a9a00ab13ac7bf45422b7eb200",
+      "source": "azoth/lib/include/azoth/base/attr/ide/rs_used_implicitly.hpp"
+    },
+    "lib/include/azoth/base/attr/import.hpp": {
+      "sha256": "b45f3216addf2a385ee3917755501f34080534179f7830ff266106beaaf224f2",
+      "source": "azoth/lib/include/azoth/base/attr/import.hpp"
+    },
+    "lib/include/azoth/base/attr/indeterminate.hpp": {
+      "sha256": "1b1070c5516ed34b220e7be60e8c0c81ba7c7742816c46538ed158b1f959bc59",
+      "source": "azoth/lib/include/azoth/base/attr/indeterminate.hpp"
+    },
+    "lib/include/azoth/base/attr/lifetime_bound.hpp": {
+      "sha256": "3aacec8650dac369a28498be3bf189dfa99791ebf0f4f921d157d764a94dc72a",
+      "source": "azoth/lib/include/azoth/base/attr/lifetime_bound.hpp"
+    },
+    "lib/include/azoth/base/attr/no_inline.hpp": {
+      "sha256": "f5c0cd73b913d06de425faa0014a9c455fac76fb1f25e547ee5dd6c46b004bf0",
+      "source": "azoth/lib/include/azoth/base/attr/no_inline.hpp"
+    },
+    "lib/include/azoth/base/attr/no_unique_address.hpp": {
+      "sha256": "bb9ef26df4cd09792179f79a00a4f265e105948cfe01e5ac38e1a77b3ec3b48c",
+      "source": "azoth/lib/include/azoth/base/attr/no_unique_address.hpp"
+    },
+    "lib/include/azoth/base/attr/nullability/nonnull.hpp": {
+      "sha256": "b3e7ea368ab3f7c88871396f4fcf696524055c501bb476e6d63b08aa6b0a7a1b",
+      "source": "azoth/lib/include/azoth/base/attr/nullability/nonnull.hpp"
+    },
+    "lib/include/azoth/base/attr/nullability/nonnull_params.hpp": {
+      "sha256": "6e0795d41c7a50c333253b68053c029398ee87e8cda2455da6524fe383dd1675",
+      "source": "azoth/lib/include/azoth/base/attr/nullability/nonnull_params.hpp"
+    },
+    "lib/include/azoth/base/attr/nullability/null_unspecified.hpp": {
+      "sha256": "0b849bb2f4a1b441448707ca9d9fdb4927cfc2c179d8507a668f958af1c7d211",
+      "source": "azoth/lib/include/azoth/base/attr/nullability/null_unspecified.hpp"
+    },
+    "lib/include/azoth/base/attr/nullability/nullable.hpp": {
+      "sha256": "fd4faa1754d3e6954d5c25565ff0068498c81cd456982543a846280ff7450724",
+      "source": "azoth/lib/include/azoth/base/attr/nullability/nullable.hpp"
+    },
+    "lib/include/azoth/base/attr/nullability/nullable_result.hpp": {
+      "sha256": "4687b09574afde069c41580981cbd788ea18f37825276f090acf15db84cae33c",
+      "source": "azoth/lib/include/azoth/base/attr/nullability/nullable_result.hpp"
+    },
+    "lib/include/azoth/base/attr/nullability/returns_nonnull.hpp": {
+      "sha256": "6827ebbabe5c49f212952d8cdf99daaf15cdbcfb1329e2ab849a518e41a17c0f",
+      "source": "azoth/lib/include/azoth/base/attr/nullability/returns_nonnull.hpp"
+    },
+    "lib/include/azoth/base/attr/packed.hpp": {
+      "sha256": "ab36f63a7fc1c0c4f1ec288b98a5909de78e669d5eb87e4bc84e97d22ec96001",
+      "source": "azoth/lib/include/azoth/base/attr/packed.hpp"
+    },
+    "lib/include/azoth/base/attr/pure.hpp": {
+      "sha256": "bd3ffac687ae42af2dda1a762c24e174cbdebf021fa70dcd564664a8d2a28713",
+      "source": "azoth/lib/include/azoth/base/attr/pure.hpp"
+    },
+    "lib/include/azoth/base/attr/safebuffers.hpp": {
+      "sha256": "a5428f0a53be85e86da7001deb52442349d1a535123a1129211ee11576e04a8f",
+      "source": "azoth/lib/include/azoth/base/attr/safebuffers.hpp"
+    },
+    "lib/include/azoth/base/attr/sanitizers/disable_sanitizer_instrumentation.hpp": {
+      "sha256": "9ca0ad5b9d98e1cab8ef626d241b3f19b84700a80cc1ef6d66d1278dca6efc73",
+      "source": "azoth/lib/include/azoth/base/attr/sanitizers/disable_sanitizer_instrumentation.hpp"
+    },
+    "lib/include/azoth/base/attr/sanitizers/no_sanitize.hpp": {
+      "sha256": "c6c3d77c19126b3d5ecba9c8880beb628c46db8b100b0bdc343ef725eaaedc85",
+      "source": "azoth/lib/include/azoth/base/attr/sanitizers/no_sanitize.hpp"
+    },
+    "lib/include/azoth/base/attr/sanitizers/no_sanitize_address.hpp": {
+      "sha256": "92380adddadbdee1f846b86cedbe88215d961fb931ede1a5fbe61ce328737615",
+      "source": "azoth/lib/include/azoth/base/attr/sanitizers/no_sanitize_address.hpp"
+    },
+    "lib/include/azoth/base/attr/sanitizers/no_sanitize_coverage.hpp": {
+      "sha256": "9857224b0a61a60914a977f37dafe155f07ee6e5f26bfdffe1f82f33b0b8d2d1",
+      "source": "azoth/lib/include/azoth/base/attr/sanitizers/no_sanitize_coverage.hpp"
+    },
+    "lib/include/azoth/base/attr/sanitizers/no_sanitize_memory.hpp": {
+      "sha256": "697ac154f467f75e1318ee691a9f50e8d7c630ea6bdf77cba9670a82c97c5e19",
+      "source": "azoth/lib/include/azoth/base/attr/sanitizers/no_sanitize_memory.hpp"
+    },
+    "lib/include/azoth/base/attr/sanitizers/no_sanitize_thread.hpp": {
+      "sha256": "c241d02d3d6ff03e926b688c4d528b09d82b5f19afb55d7d183402f5f92d3cc8",
+      "source": "azoth/lib/include/azoth/base/attr/sanitizers/no_sanitize_thread.hpp"
+    },
+    "lib/include/azoth/base/attr/sanitizers/no_sanitize_undefined.hpp": {
+      "sha256": "b930846db7d0422c3da272d08b7703dcbfb6a29f965f789f1390758256a23ae3",
+      "source": "azoth/lib/include/azoth/base/attr/sanitizers/no_sanitize_undefined.hpp"
+    },
+    "lib/include/azoth/base/attr/visible_type.hpp": {
+      "sha256": "c15f73a3c1bdd27fd23b49aeb610c5efaf8f0d2f8937163d055445ce0b88f4d3",
+      "source": "azoth/lib/include/azoth/base/attr/visible_type.hpp"
+    },
+    "lib/include/azoth/base/cc/attr/assume.h": {
+      "sha256": "d77ea915cf38765f20689a2c052a646c944faa35c0732cbf847dd79204fb85a7",
+      "source": "azoth/lib/include/azoth/base/cc/attr/assume.h"
+    },
+    "lib/include/azoth/base/cc/attr/deprecated.h": {
+      "sha256": "248fad128672a06cf8fff95b47d68146659ebb8e88dfb994530881666d7223dd",
+      "source": "azoth/lib/include/azoth/base/cc/attr/deprecated.h"
+    },
+    "lib/include/azoth/base/cc/attr/fallthrough.h": {
+      "sha256": "7972aea5f9a75eb42e5459f838db65d540e2664ed0bedb482d7cd21403a6885a",
+      "source": "azoth/lib/include/azoth/base/cc/attr/fallthrough.h"
+    },
+    "lib/include/azoth/base/cc/attr/maybe_unused.h": {
+      "sha256": "19e8019abcfae598a2fd1043ee3584128f50e6666be6c9afc00007daec47fabf",
+      "source": "azoth/lib/include/azoth/base/cc/attr/maybe_unused.h"
+    },
+    "lib/include/azoth/base/cc/attr/nodiscard.h": {
+      "sha256": "6dec47993163108c26b1cab462fd6c4889dcca3f20d2e948a9e52f7215fca64e",
+      "source": "azoth/lib/include/azoth/base/cc/attr/nodiscard.h"
+    },
+    "lib/include/azoth/base/cc/attr/noreturn.h": {
+      "sha256": "42c35113e58af7aad063a90406962f621f6e8ec61f65204976778d16ce611e8c",
+      "source": "azoth/lib/include/azoth/base/cc/attr/noreturn.h"
+    },
+    "lib/include/azoth/base/cc/config/std.h": {
+      "sha256": "dcef17b36fc3ce4de1cb4734e95da057012310d41e423c34192128bee53f1f60",
+      "source": "azoth/lib/include/azoth/base/cc/config/std.h"
+    },
+    "lib/include/azoth/base/cc/pp/cast.h": {
+      "sha256": "2363bc1aab41cd39157a78ec39e8c7434a84f7ebbcd6adc281b9ecc2184cf93f",
+      "source": "azoth/lib/include/azoth/base/cc/pp/cast.h"
+    },
+    "lib/include/azoth/base/cc/pp/unreachable.h": {
+      "sha256": "f04ed3277d8d5b50075468e9ab6f662fd4214f556663ab70496363ee344f4957",
+      "source": "azoth/lib/include/azoth/base/cc/pp/unreachable.h"
+    },
+    "lib/include/azoth/base/cc/std/alignas.h": {
+      "sha256": "c5d65e1d14da0d52e67e81c89f04fc6e8a92b732489bd3bbc80cd374344785c1",
+      "source": "azoth/lib/include/azoth/base/cc/std/alignas.h"
+    },
+    "lib/include/azoth/base/cc/std/alignof.h": {
+      "sha256": "f4badfae0f76d1ea02a1afcde7f92be42f1cab601797785e68775aec7d413cd2",
+      "source": "azoth/lib/include/azoth/base/cc/std/alignof.h"
+    },
+    "lib/include/azoth/base/cc/std/bool.h": {
+      "sha256": "b754f857ba7c079d56bb58f93a7cb2376e75fee063596461cb6062a0eb902866",
+      "source": "azoth/lib/include/azoth/base/cc/std/bool.h"
+    },
+    "lib/include/azoth/base/cc/std/static_assert.h": {
+      "sha256": "6dc32d4605abb2e5c16a021846de87dd294c19225b463df7709bc9cf23c1e7df",
+      "source": "azoth/lib/include/azoth/base/cc/std/static_assert.h"
+    },
+    "lib/include/azoth/base/cc/std/thread_local.h": {
+      "sha256": "6b0a7ca8c34236d389e39a8032c2ded117fb261575cf8c293a4ace5def8b5ca5",
+      "source": "azoth/lib/include/azoth/base/cc/std/thread_local.h"
+    },
+    "lib/include/azoth/base/cc/std/typeof.h": {
+      "sha256": "c9010f2a97143e583f444c12b94669f3297821ebf982c68d26f720d75fa9a987",
+      "source": "azoth/lib/include/azoth/base/cc/std/typeof.h"
+    },
+    "lib/include/azoth/base/cc/std/typeof_unqual.h": {
+      "sha256": "d8ccae6314d57ab0061dd4a1f3074917b1b5fa4bf7cdcf032d159d04880509d3",
+      "source": "azoth/lib/include/azoth/base/cc/std/typeof_unqual.h"
+    },
+    "lib/include/azoth/base/config/__compilers/compiler_clang.hpp": {
+      "sha256": "857257309a2b7af151c6fb0b4923b8b0799345f2ba01c36a667adc4df012c4b6",
+      "source": "azoth/lib/include/azoth/base/config/__compilers/compiler_clang.hpp"
+    },
+    "lib/include/azoth/base/config/__compilers/compiler_gcc.hpp": {
+      "sha256": "e0a9164dfd33ab9bb02774ff6c6eb195aa0a2f619d548274c2332ca93af740a0",
+      "source": "azoth/lib/include/azoth/base/config/__compilers/compiler_gcc.hpp"
+    },
+    "lib/include/azoth/base/config/__compilers/compiler_msvc.hpp": {
+      "sha256": "64c09b1fc53397d7e1fdb2f4c3111ea85651406c40c49af14eff754004eaa94e",
+      "source": "azoth/lib/include/azoth/base/config/__compilers/compiler_msvc.hpp"
+    },
+    "lib/include/azoth/base/config/interference.hpp": {
+      "sha256": "8db7fff0bc390ff28d7d565adbf613d95366e64e69f6c277c6b781468eccfcc2",
+      "source": "azoth/lib/include/azoth/base/config/interference.hpp"
+    },
+    "lib/include/azoth/base/config/platform.hpp": {
+      "sha256": "19b232f527e0880ed814c999b8cfda4cf25a1c1da5f7aa9a46df5f0ee98959e0",
+      "source": "azoth/lib/include/azoth/base/config/platform.hpp"
+    },
+    "lib/include/azoth/base/config/sanitizers.hpp": {
+      "sha256": "1fe63d3a51381d3e856615975da6eeac6afc80bdd6b77247b0eefc91360a574b",
+      "source": "azoth/lib/include/azoth/base/config/sanitizers.hpp"
+    },
+    "lib/include/azoth/base/config/threading.hpp": {
+      "sha256": "464ade0d6aa1509746f531aaa687ac4dd9c6ecb9cc4ec4794276c303481f8acd",
+      "source": "azoth/lib/include/azoth/base/config/threading.hpp"
+    },
+    "lib/include/azoth/base/pp/compilers/warning_clang.hpp": {
+      "sha256": "236ff75e86a33a7574871d37b6d5f436656f1eb73183b2160df7bc33d9da7a15",
+      "source": "azoth/lib/include/azoth/base/pp/compilers/warning_clang.hpp"
+    },
+    "lib/include/azoth/base/pp/compilers/warning_gcc.hpp": {
+      "sha256": "aa97624e957d21eebff949bb26f38fb0a96ff621908007dc3d01d5c6a966029a",
+      "source": "azoth/lib/include/azoth/base/pp/compilers/warning_gcc.hpp"
+    },
+    "lib/include/azoth/base/pp/compilers/warning_msvc.hpp": {
+      "sha256": "52f174847c7db9763e57b542d64ec217c0a0ce7867764bd9974cd56cd84ef692",
+      "source": "azoth/lib/include/azoth/base/pp/compilers/warning_msvc.hpp"
+    },
+    "lib/include/azoth/base/pp/discard.hpp": {
+      "sha256": "42440bc0179b2a9b882a2ad02f9c3604f75dc9ebaaf29f6efbf443d8495025d1",
+      "source": "azoth/lib/include/azoth/base/pp/discard.hpp"
+    },
+    "lib/include/azoth/base/pp/forward.hpp": {
+      "sha256": "49e54c10e121400226dc16e7a382dd486098327433db85b049ae4e361a60a29c",
+      "source": "azoth/lib/include/azoth/base/pp/forward.hpp"
+    },
+    "lib/include/azoth/base/pp/has_attribute.hpp": {
+      "sha256": "9dd9d31837007ba7c46c4284c141c245f5a0f7c2df2805a110dc6d955141745b",
+      "source": "azoth/lib/include/azoth/base/pp/has_attribute.hpp"
+    },
+    "lib/include/azoth/base/pp/has_builtin.hpp": {
+      "sha256": "07fab8220f8c2653245cdf72f962b7b64cb4a63509da37e74bb751ff86e76c4e",
+      "source": "azoth/lib/include/azoth/base/pp/has_builtin.hpp"
+    },
+    "lib/include/azoth/base/pp/has_feature.hpp": {
+      "sha256": "324a702cdfa928a7330160b9eeae621f43484407b1e303a06591f38bdb981808",
+      "source": "azoth/lib/include/azoth/base/pp/has_feature.hpp"
+    },
+    "lib/include/azoth/base/pp/has_warning.hpp": {
+      "sha256": "e87af57bfedd5654ec2bd34ba184c0b8558cacf5a4ef27ca3f41d566e9a392b2",
+      "source": "azoth/lib/include/azoth/base/pp/has_warning.hpp"
+    },
+    "lib/include/azoth/base/pp/join.hpp": {
+      "sha256": "ff439d299e9ffa2be4037fe014dcba711e44b6242f5c30228206560cdfd92c23",
+      "source": "azoth/lib/include/azoth/base/pp/join.hpp"
+    },
+    "lib/include/azoth/base/pp/likely.hpp": {
+      "sha256": "89eb19bc13bc053dd8a176892c3137e2c0f4e2a8393888ddd6e9134d4a06c598",
+      "source": "azoth/lib/include/azoth/base/pp/likely.hpp"
+    },
+    "lib/include/azoth/base/pp/noexcept.hpp": {
+      "sha256": "5a5517b3272bf2ca2add17761dc302d39d38c0447ffe4cac89dc769a5e7d875e",
+      "source": "azoth/lib/include/azoth/base/pp/noexcept.hpp"
+    },
+    "lib/include/azoth/base/pp/pack.hpp": {
+      "sha256": "11eb59a770ce56d417098280b76fe986ebceb0cde6d154499488df987f782053",
+      "source": "azoth/lib/include/azoth/base/pp/pack.hpp"
+    },
+    "lib/include/azoth/base/pp/restrict.hpp": {
+      "sha256": "8b9877bf635aab4459993846d07eb9ef6c50331ca0a044736ba984f1c950ed8e",
+      "source": "azoth/lib/include/azoth/base/pp/restrict.hpp"
+    },
+    "lib/include/azoth/base/pp/stringify.hpp": {
+      "sha256": "e04a36734d6e1d085c7350c32d06105df7853417983f8a5be9e9d72ed4304a54",
+      "source": "azoth/lib/include/azoth/base/pp/stringify.hpp"
+    },
+    "lib/include/azoth/base/pp/tokens.hpp": {
+      "sha256": "d1fc14d6bebbea49c84959431fbc7f3e557e077f78e10d6ab7903e2da1a88c1a",
+      "source": "azoth/lib/include/azoth/base/pp/tokens.hpp"
+    },
+    "lib/include/azoth/base/pp/unlikely.hpp": {
+      "sha256": "f3524f3ec6efd69249e0ccf9e6f507c3ebbaa752fe3c99ca5dbbde50f7029037",
+      "source": "azoth/lib/include/azoth/base/pp/unlikely.hpp"
+    },
+    "tests/CMakeLists.txt": {
+      "sha256": "429eda7d01b324f6d33b11400c29d760b40581a67c989dc50054197d2302af56",
+      "source": "azoth/packages/libs/base/tests/CMakeLists.txt"
+    },
+    "tests/attributes.c": {
+      "sha256": "fce8189bcbd084427e51f4acae7e1409e4105341ccf729e6cc5f92d7e2aba4e7",
+      "source": "azoth/packages/libs/base/tests/attributes.c"
+    },
+    "tests/attributes.cpp": {
+      "sha256": "35e9da1848c1b7fc56512a62eb090f7ae60bdc43c829983e0d3eb715e63d74e8",
+      "source": "azoth/packages/libs/base/tests/attributes.cpp"
+    },
+    "tests/base_tests.c": {
+      "sha256": "c1ca2789fd4d9d899e9ed248929d6322b2f9125f2837aa429fd68405d1d3b6be",
+      "source": "azoth/packages/libs/base/tests/base_tests.c"
+    },
+    "tests/base_tests.cpp": {
+      "sha256": "065ae9f839a2799040ff632757c725e5a3a9b651eed33f86ba12af09926908df",
+      "source": "azoth/packages/libs/base/tests/base_tests.cpp"
+    },
+    "tests/c23_compat.c": {
+      "sha256": "1b35caa479b35e3c5e3ce3a56c9dad60661086299b72e4dc2e0b5c22b7052da2",
+      "source": "azoth/packages/libs/base/tests/c23_compat.c"
+    }
+  },
+  "build": {
+    "HEADERS": [
+      "azoth/base/attr/align_func.hpp",
+      "azoth/base/attr/cold.hpp",
+      "azoth/base/attr/export.hpp",
+      "azoth/base/attr/flag_enum.hpp",
+      "azoth/base/attr/flatten.hpp",
+      "azoth/base/attr/force_inline.hpp",
+      "azoth/base/attr/force_inline_lambda.hpp",
+      "azoth/base/attr/gsl/owner.hpp",
+      "azoth/base/attr/gsl/pointer.hpp",
+      "azoth/base/attr/gsl/suppress.hpp",
+      "azoth/base/attr/hot.hpp",
+      "azoth/base/attr/ide/rs_format.hpp",
+      "azoth/base/attr/ide/rs_guard.hpp",
+      "azoth/base/attr/ide/rs_has_side_effects.hpp",
+      "azoth/base/attr/ide/rs_pass_by_value.hpp",
+      "azoth/base/attr/ide/rs_used_implicitly.hpp",
+      "azoth/base/attr/import.hpp",
+      "azoth/base/attr/indeterminate.hpp",
+      "azoth/base/attr/lifetime_bound.hpp",
+      "azoth/base/attr/no_inline.hpp",
+      "azoth/base/attr/no_unique_address.hpp",
+      "azoth/base/attr/nullability/nonnull.hpp",
+      "azoth/base/attr/nullability/nonnull_params.hpp",
+      "azoth/base/attr/nullability/null_unspecified.hpp",
+      "azoth/base/attr/nullability/nullable.hpp",
+      "azoth/base/attr/nullability/nullable_result.hpp",
+      "azoth/base/attr/nullability/returns_nonnull.hpp",
+      "azoth/base/attr/packed.hpp",
+      "azoth/base/attr/pure.hpp",
+      "azoth/base/attr/safebuffers.hpp",
+      "azoth/base/attr/sanitizers/disable_sanitizer_instrumentation.hpp",
+      "azoth/base/attr/sanitizers/no_sanitize.hpp",
+      "azoth/base/attr/sanitizers/no_sanitize_address.hpp",
+      "azoth/base/attr/sanitizers/no_sanitize_coverage.hpp",
+      "azoth/base/attr/sanitizers/no_sanitize_memory.hpp",
+      "azoth/base/attr/sanitizers/no_sanitize_thread.hpp",
+      "azoth/base/attr/sanitizers/no_sanitize_undefined.hpp",
+      "azoth/base/attr/visible_type.hpp",
+      "azoth/base/cc/attr/assume.h",
+      "azoth/base/cc/attr/deprecated.h",
+      "azoth/base/cc/attr/fallthrough.h",
+      "azoth/base/cc/attr/maybe_unused.h",
+      "azoth/base/cc/attr/nodiscard.h",
+      "azoth/base/cc/attr/noreturn.h",
+      "azoth/base/cc/config/std.h",
+      "azoth/base/cc/pp/cast.h",
+      "azoth/base/cc/pp/unreachable.h",
+      "azoth/base/cc/std/alignas.h",
+      "azoth/base/cc/std/alignof.h",
+      "azoth/base/cc/std/bool.h",
+      "azoth/base/cc/std/static_assert.h",
+      "azoth/base/cc/std/thread_local.h",
+      "azoth/base/cc/std/typeof.h",
+      "azoth/base/cc/std/typeof_unqual.h",
+      "azoth/base/config/__compilers/compiler_clang.hpp",
+      "azoth/base/config/__compilers/compiler_gcc.hpp",
+      "azoth/base/config/__compilers/compiler_msvc.hpp",
+      "azoth/base/config/interference.hpp",
+      "azoth/base/config/platform.hpp",
+      "azoth/base/config/sanitizers.hpp",
+      "azoth/base/config/threading.hpp",
+      "azoth/base/pp/compilers/warning_clang.hpp",
+      "azoth/base/pp/compilers/warning_gcc.hpp",
+      "azoth/base/pp/compilers/warning_msvc.hpp",
+      "azoth/base/pp/discard.hpp",
+      "azoth/base/pp/forward.hpp",
+      "azoth/base/pp/has_attribute.hpp",
+      "azoth/base/pp/has_builtin.hpp",
+      "azoth/base/pp/has_feature.hpp",
+      "azoth/base/pp/has_warning.hpp",
+      "azoth/base/pp/join.hpp",
+      "azoth/base/pp/likely.hpp",
+      "azoth/base/pp/noexcept.hpp",
+      "azoth/base/pp/pack.hpp",
+      "azoth/base/pp/restrict.hpp",
+      "azoth/base/pp/stringify.hpp",
+      "azoth/base/pp/tokens.hpp",
+      "azoth/base/pp/unlikely.hpp"
+    ],
+    "SOURCES": [],
+    "PRIVATE_HEADERS": [],
+    "TESTS": []
+  }
+}
